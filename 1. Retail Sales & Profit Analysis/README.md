@@ -68,11 +68,11 @@ An end-to-end **Data Analytics & Business Intelligence** project analyzing **~8,
 ## Repository Structure
 
 ```text
-├── Cleaned data.xlsx                              # Cleaned & standardized dataset (~8,400 rows, 21 columns)
-├── Project-01 Retail Sales & Profit Analysis.xlsx # Master workbook (Raw, Cleaned, KPIs, Pivot Analysis, Q&A, Insights)
+├── Retail Sales & Profit Analysis.xlsx            # Master workbook (Raw, Cleaned, KPIs, Pivot Analysis, Q&A, Insights)
 ├── Retail Analysis.sql                            # MySQL queries answering the 5 core business questions
 ├── Dashboard-Retail.pbix                          # Interactive Power BI executive dashboard
-├── Project 1– Retail Sales & Profit Analysis Docx.docx # Project requirements & scope document
+├── Retail Sales & Profit Analysis (2009-2012)     # Executive Presentation
+├── Requirement DOC.pdf                            # Project requirements & scope document
 └── README.md                                      # Project documentation
 ```
 
