@@ -88,11 +88,10 @@ An end-to-end **E-Commerce Sales Data Analysis** project evaluating **15,000 tra
 Project 2/
 ├── Ecommerce_sales_dataset_Analysis.xlsx   # 5-sheet workbook (RAW data, Cleaned Data, Data Analysis, Business Insights, Short Summary Of Insights)
 ├── e-commerce Business Question Analysis.sql # MySQL queries answering the 5 core business questions
-├── Ecommerce_sales_Dashboard.pbix          # Interactive Power BI sales & profit dashboard
-├── Ecommerce_salesdata.csv                 # Source dataset (15,000 records)
-├── ecommerce_salesdata.sql                 # SQL database dump
-├── DOC.pdf                                 # Project scope & requirements brief
-└── README.md                               # Project documentation (this file)
+├── Ecommerce_sales_Dashboard.pbix            # Interactive Power BI sales & profit dashboard
+├── ECommerce_Sales_Profitability_2023_2024   # Executive Presentation
+├── Requirement Document.pdf                  # Project scope & requirements brief
+└── README.md                                 # Project documentation (this file)
 ```
 
 ---
