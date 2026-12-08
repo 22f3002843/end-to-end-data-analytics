@@ -31,8 +31,7 @@ An end-to-end **Supply Chain & Inventory Analytics** project built with **Micros
 ├── Supply_chain_Analysis.sql                # MySQL queries for inventory health, velocity tiers, supplier scorecard, delays & 5 business questions
 ├── Sales performance DASHBOARD.pbix         # Interactive Power BI dashboard source file
 ├── Sales performance DASHBOARD.pdf          # Exported PDF snapshot of the Power BI dashboard
-├── DOC_P3.pdf                               # Project specification & workflow documentation
-├── Supply_chain_inventory_project Doc.docx  # Supporting project documentation
+├── BRD_Supply Chain.pdf                               # Project specification & workflow documentation
 └── README.md                                # Project documentation & findings summary
 ```
 
